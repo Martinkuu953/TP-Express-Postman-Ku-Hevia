@@ -1,0 +1,28 @@
+{
+  "name": "tp-express-postman",
+  "version": "1.0.0",
+  
+  "description": "",
+  "homepage": "https://github.com/Martinkuu953/TP-Express-Postman-Ku-Hevia#readme",
+  "bugs": {
+    "url": "https://github.com/Martinkuu953/TP-Express-Postman-Ku-Hevia/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Martinkuu953/TP-Express-Postman-Ku-Hevia.git"
+  },
+  "license": "ISC",
+  "author": "Aaron Martin Ku",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+      "server": "node --watch src/index.js"
+  },
+  
+"dependencies": {
+  "axios":   "^1.6.0",
+  "cors":    "^2.8.5",
+  "express": "^5.0.0-beta.2"
+}
+}
