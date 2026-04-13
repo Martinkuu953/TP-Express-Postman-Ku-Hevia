@@ -4,7 +4,10 @@ import cors    from "cors";     // npm i cors
 import Alumno from "./models/alumno.js";
 
 import {
-restar, sumar, dividir, multiplicar
+  sumar,
+  restar,
+  multiplicar,
+  dividir
 } from "./modules/matematica.js";
 
 import {
