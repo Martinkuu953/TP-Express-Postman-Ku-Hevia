@@ -33,17 +33,20 @@ app.get('/saludar/:nombre', (req, res) => {
 });
 
 app.get('/validarfecha/:anio/:mes/:dia', (req, res) => {
-  const { anio, mes, dia } = req.params;
-const fechaStr = `${anio}-${mes}-${dia}`;
-  const timestamp = Date.parse(fechaStr); 
-
-  if (isNaN(timestamp)) {
+  const anio = parseInt(req.params.anio);
+  const mes = parseInt(req.params.mes) - 1;
+  const dia = parseInt(req.params.dia);
+  const fecha = new Date(anio, mes, dia);
+  if (
+    fecha.getFullYear() === anio &&
+    fecha.getMonth() === mes &&
+    fecha.getDate() === dia
+  ) {
+    return res.status(200).send('Fecha válida');
+  } else {
     return res.status(400).send('Fecha inválida');
   }
-  res.status(200).send('Fecha válida'); 
 });
-
-
 app.get('/matematica/sumar', (req, res) => {
   const n1 = parseInt(req.query.n1);
   const n2 = parseInt(req.query.n2);
